@@ -1,0 +1,17 @@
+/* Content styles for X.com extension */
+
+#x-extension-banner {
+  transition: opacity 0.3s ease;
+}
+
+/* Example: Highlight tweets with a subtle border */
+[data-testid="tweet"]:hover {
+  box-shadow: 0 0 0 1px #1d9bf0 !important;
+  transition: box-shadow 0.2s ease;
+}
+
+/* Custom styling for extension elements */
+.x-extension-highlight {
+  background-color: rgba(29, 155, 240, 0.1) !important;
+  border-left: 3px solid #1d9bf0 !important;
+}
